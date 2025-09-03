@@ -1,0 +1,83 @@
+
+body {
+    background-image: url('https://example.com/c_programming_background.png'); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+        background-image: url(photo-1484480974693-6ca0a78fb36b.jpeg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+       
+    
+    
+}
+
+.todo-container {
+    background-image: linear-gradient(to right, rgba(80, 175, 215, 0), rgb(74, 146, 205));
+    background-size: cover;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #021427;
+}
+
+.input-group .form-control {
+    border-radius: 4px 0 0 4px;
+}
+
+.input-group .btn {
+    border-radius: 0 4px 4px 0;
+}
+
+.list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 5px;
+    
+        background-image: linear-gradient(to right, rgba(255,0,0,0), rgba(255,0,0,1));
+      
+    color: #333;
+}
+
+.btn-success {
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+}
+
+.list-group-item:hover {
+    background-color: #e2e6ea;
+    cursor: pointer;
+}
+
+@media (max-width: 576px) {
+    h1 {
+        font-size: 1.5em;
+    }
+
+    .todo-container {
+        padding: 15px;
+    }
+}
